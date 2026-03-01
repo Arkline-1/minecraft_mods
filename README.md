@@ -3,8 +3,8 @@
 **Version:** 1.21.11\
 **Loader:** Fabric\
 **Assemblies:**
-- Everyday-played setup
 - Building setup
+- Everyday-played setup
 
 **Download instruction:**
 1. Download Minecraft 1.21.11 on Fabric
@@ -20,8 +20,8 @@ In all assemblies you can check list mods, list mods with describtion on -ru and
 **Версия:** 1.21.11\
 **Загрузчик:** Fabric\
 **Сборки:**
-- Для ежедневной игры
 - Для строительства
+- Для ежедневной игры
 
 **Инструкция по установке:**
 1. Скачать Minecraft версии 1.21.11 на загрузчике Fabric
